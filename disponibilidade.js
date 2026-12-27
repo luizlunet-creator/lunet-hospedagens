@@ -9,7 +9,7 @@
 // aqui. Uma falha ao baixar/ler um calendario NUNCA apaga a disponibilidade
 // anterior — nesse caso o arquivo so' e' deixado como estava.
 window.LUNET_AVAILABILITY = {
-  "generatedAt": "2026-12-27T16:25:16.501Z",
+  "generatedAt": "2026-12-27T20:50:31.649Z",
   "blocks": [
     {
       "apt": "airbnb06",
